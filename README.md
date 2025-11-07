@@ -1,0 +1,1 @@
+# MINIM_1_EXAMEN
